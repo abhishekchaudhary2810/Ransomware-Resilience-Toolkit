@@ -1,0 +1,20 @@
+metric_id,label,control_id,source_table,business_respondents,charity_respondents,business_total,micro,small,medium,large,charity_total
+cyber_priority_high,Cybersecurity is a high management priority,GV-01,Table1,1051,530,72.0,69.4,81.9,92.0,100.0,60.4
+senior_owner,Senior manager has cybersecurity responsibility,GV-01,Table9,2112,1085,30.9,28.8,36.9,51.6,68.0,29.9
+formal_policy,Formal cybersecurity policy,GV-02,Table9,2112,1085,35.9,31.1,52.2,74.7,89.1,32.7
+business_continuity,Business continuity plan covers cybersecurity,ID-01,Table9,2112,1085,32.7,28.9,43.9,72.9,85.2,20.3
+critical_assets,"Written list of critical data, systems or assets",ID-01,Table9,2112,1085,29.4,25.8,41.6,59.4,69.6,29.4
+risk_assessment,Cybersecurity risk assessment in last 12 months,GV-04,Table12,2112,1085,29.6,26.1,40.6,61.6,71.5,27.1
+security_monitoring,Uses specific security monitoring tools,DE-01,Table12,2112,1085,31.8,29.5,37.7,56.5,71.1,19.0
+awareness_testing,Tested staff awareness or response,PR-04,Table12,2112,1085,22.1,18.5,33.6,51.9,76.0,13.1
+patch_14_days,Policy to apply security updates within 14 days,PR-02,Table15,2112,1085,34.3,32.4,39.1,56.0,73.5,19.9
+malware_protection,Up-to-date malware protection,DE-01,Table15,2112,1085,81.4,80.2,85.5,90.9,92.6,62.5
+restricted_admin,Restricts administrative and access rights,PR-01,Table15,2112,1085,72.8,69.5,85.6,95.7,96.1,65.5
+cloud_backup,Secure cloud backup,PR-03,Table15,2112,1085,74.2,72.7,80.1,84.0,78.7,57.1
+two_factor,Requires two-factor authentication,PR-01,Table15,2112,1085,46.9,43.5,57.6,78.8,89.8,38.0
+annual_training,Cybersecurity training in last 12 months,PR-04,Table19,2112,1085,18.8,14.4,33.1,53.8,84.4,16.7
+supplier_review,Reviewed supplier cybersecurity risk,GV-03,Table26,2112,1085,15.8,13.6,23.4,30.7,50.7,10.0
+incident_roles,Assigned incident roles and responsibilities,RS-01,Table41,2112,1085,38.6,35.5,48.2,66.9,81.5,31.4
+incident_plan,Formal incident response plan,RS-01,Table41,2112,1085,25.0,21.4,36.5,57.5,75.7,18.7
+crisis_communications,External communications and public engagement plans,RS-02,Table41,2112,1085,15.8,13.2,24.0,37.2,62.8,13.9
+restore_under_day,Operations restored in less than one day,RC-02,Table36,970,388,86.7,86.3,87.4,91.3,91.5,91.5
