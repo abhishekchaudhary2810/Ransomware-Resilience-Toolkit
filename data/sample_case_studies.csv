@@ -1,0 +1,73 @@
+profile_id,profile_name,sector,assessment_date,expected_band,question_id,maturity,evidence,evidence_note,action_note
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,GV-01,1,0,Management statement only,No named risk owner
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,GV-02,1,1,Draft security policy,Policies are incomplete
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,GV-03,0,0,,Suppliers not assessed
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,GV-04,1,0,Informal risk list,No formal acceptance
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,ID-01,1,1,Draft service list,Downtime not agreed
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,ID-02,1,0,Old spreadsheet,Inventory incomplete
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,ID-03,0,0,,Data not classified
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,ID-04,0,0,,Dependencies unknown
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,PR-01,1,1,Account list export,Shared admin accounts remain
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,PR-02,1,0,Ad hoc patch notes,No patch deadlines
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,PR-03,1,1,Backup console screenshot,Backups use domain credentials
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,PR-04,1,1,Annual training slide,No exercise results
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,DE-01,1,1,Antivirus console screenshot,Limited monitoring
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,DE-02,0,0,,Logs remain local
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,DE-03,0,0,,No ransomware detections
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,DE-04,0,0,,Detections not tested
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,RS-01,1,1,Generic incident plan,No ransomware playbook
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,RS-02,1,0,Contact list,Contacts not validated
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,RS-03,0,0,,No forensic procedure
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,RS-04,0,0,,No tabletop exercise
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,RC-01,1,0,Informal recovery target,RTO and RPO not approved
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,RC-02,1,1,Single file restore record,No service-level test
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,RC-03,0,0,,No clean recovery sequence
+low,SmallCare Clinic - Initial,Healthcare,2026-11-10,Initial,RC-04,0,0,,Lessons not tracked
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,GV-01,3,2,Quarterly risk committee minutes,Metrics need refinement
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,GV-02,3,2,Approved policy suite,Recovery policy review due
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,GV-03,2,2,Supplier assessment records,Only tier-one suppliers covered
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,GV-04,2,2,Risk register extract,Some actions overdue
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,ID-01,3,2,Approved business impact analysis,One service pending review
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,ID-02,3,2,Asset management export,Cloud reconciliation monthly
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,ID-03,2,2,Data classification standard,Legacy shares partly classified
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,ID-04,2,1,Draft dependency maps,Restoration order not tested
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,PR-01,3,2,Quarterly access review,MFA exception remains
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,PR-02,3,2,Vulnerability dashboard,Exception ageing needs control
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,PR-03,3,2,Immutable backup configuration,Deletion control not independently tested
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,PR-04,2,2,Training completion report,Targeted simulation planned
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,DE-01,3,2,EDR coverage report,Several legacy servers excluded
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,DE-02,2,2,SIEM source inventory,Backup logs missing
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,DE-03,2,2,Ransomware alert catalogue,Tuning evidence limited
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,DE-04,2,1,Exercise plan,Technical validation incomplete
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,RS-01,3,2,Approved ransomware playbook,One escalation path outdated
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,RS-02,2,2,Crisis communication matrix,Customer messages not rehearsed
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,RS-03,2,2,Forensic retainer contract,Evidence checklist not exercised
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,RS-04,2,2,Tabletop report,Several actions still open
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,RC-01,3,2,Service recovery objectives,Architecture validation partial
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,RC-02,2,2,Quarterly restore records,Tests cover individual systems
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,RC-03,2,1,Draft clean recovery plan,Identity sequence untested
+medium,Regional Finance Co - Developing,Financial services,2026-11-10,Defined,RC-04,2,2,Improvement tracker,Closure verification inconsistent
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,GV-01,3,3,Signed governance minutes and metrics,Continuous oversight
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,GV-02,4,3,Approved linked policy set,Annual review complete
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,GV-03,3,3,Audited supplier assurance records,Expand fourth-party mapping
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,GV-04,4,3,Risk treatment dashboard,All exceptions time-bound
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,ID-01,3,3,Tested business impact analysis,Targets exercised
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,ID-02,4,3,Reconciled asset inventory,Automated daily reconciliation
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,ID-03,3,3,Sampled classification audit,Minor legacy backlog
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,ID-04,4,3,Validated dependency maps,Recovery sequence tested
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,PR-01,3,3,PAM and MFA audit report,No material exceptions
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,PR-02,3,3,SLA performance dashboard,Small exception backlog
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,PR-03,4,3,Immutable backup test report,Deletion tests passed
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,PR-04,3,3,Simulation metrics and actions,Role-based refresh planned
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,DE-01,4,3,Validated EDR coverage report,Tamper alerts tested
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,DE-02,4,3,SIEM source and retention audit,Critical sources complete
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,DE-03,4,3,Purple-team detection results,Rules tuned after exercise
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,DE-04,3,3,Quarterly validation reports,Increase cloud scenarios
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,RS-01,4,3,Exercised ransomware playbook,Actions closed
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,RS-02,3,3,Crisis exercise communication log,External messages validated
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,RS-03,3,3,Forensic exercise evidence,Retainer tested
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,RS-04,4,3,Cross-functional exercise report,Board attended exercise
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,RC-01,4,3,Measured RTO and RPO results,Targets achieved
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,RC-02,4,3,Full service restore report,Integrity and time verified
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,RC-03,4,3,Clean-room recovery exercise,Identity-first sequence passed
+high,Resilient Manufacturing Group - Managed,Manufacturing,2026-11-10,Managed,RC-04,3,3,Verified improvement register,Two enhancements scheduled

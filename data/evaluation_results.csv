@@ -1,0 +1,4 @@
+profile_id,profile_name,expected_range,overall_score,recovery_readiness,evidence_confidence,maturity_band,result
+low,SmallCare Clinic - Initial,0-35,9.6,9.7,11.6,Initial,PASS
+medium,Regional Finance Co - Developing,35-70,51.3,50.6,62.4,Defined,PASS
+high,Resilient Manufacturing Group - Managed,70-100,89.7,95.2,100.0,Managed,PASS
